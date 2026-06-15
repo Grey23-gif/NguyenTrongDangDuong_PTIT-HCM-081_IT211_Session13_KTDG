@@ -1,0 +1,14 @@
+[2026-06-15 07:34:44] [INFO] [c.example.library.BookControllerTest] - Starting BookControllerTest using Java 21.0.7 with PID 6800 (started by phamt in D:\HK3\IT211\ss13\ktgd\base-project-ss13)
+[2026-06-15 07:34:44] [DEBUG] [c.example.library.BookControllerTest] - Running with Spring Boot v3.2.5, Spring v6.1.6
+[2026-06-15 07:34:44] [INFO] [c.example.library.BookControllerTest] - No active profile set, falling back to 1 default profile: "default"
+[2026-06-15 07:34:47] [INFO] [o.s.b.t.m.w.SpringBootMockServletContext] - Initializing Spring TestDispatcherServlet ''
+[2026-06-15 07:34:47] [INFO] [o.s.t.w.s.TestDispatcherServlet] - Initializing Servlet ''
+[2026-06-15 07:34:47] [INFO] [o.s.t.w.s.TestDispatcherServlet] - Completed initialization in 2 ms
+[2026-06-15 07:34:47] [INFO] [c.example.library.BookControllerTest] - Started BookControllerTest in 3.872 seconds (process running for 10.966)
+[2026-06-15 07:35:18] [INFO] [c.example.library.BookControllerTest] - Starting BookControllerTest using Java 21.0.7 with PID 23412 (started by phamt in D:\HK3\IT211\ss13\ktgd\base-project-ss13)
+[2026-06-15 07:35:18] [DEBUG] [c.example.library.BookControllerTest] - Running with Spring Boot v3.2.5, Spring v6.1.6
+[2026-06-15 07:35:18] [INFO] [c.example.library.BookControllerTest] - No active profile set, falling back to 1 default profile: "default"
+[2026-06-15 07:35:21] [INFO] [o.s.b.t.m.w.SpringBootMockServletContext] - Initializing Spring TestDispatcherServlet ''
+[2026-06-15 07:35:21] [INFO] [o.s.t.w.s.TestDispatcherServlet] - Initializing Servlet ''
+[2026-06-15 07:35:21] [INFO] [o.s.t.w.s.TestDispatcherServlet] - Completed initialization in 1 ms
+[2026-06-15 07:35:21] [INFO] [c.example.library.BookControllerTest] - Started BookControllerTest in 3.538 seconds (process running for 4.815)
